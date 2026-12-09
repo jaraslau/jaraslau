@@ -1,5 +1,7 @@
 <h1 align="center">Jarosław D.</h1>
-<h2 align="center">Backend Developer (Python / FastAPI)</h2>
+<h2 align="center">Backend Developer (Python | FastAPI)</h2>
+
+<p align="center">Currently working on a Microsoft project as part of Akvelon's engineering team.</p>
  
 <p align="center">Former Computer Science student at the University of Łódź.</p>
 <p align="center">Currently studying Applied Computer Science at Warsaw University of Technology.</p>
@@ -40,7 +42,7 @@
 
   <tr>
     <td><b>Cloud & CI/CD</b></td>
-    <td>AWS (S3, Lambda, SES, IAM), GitHub Actions, Jenkins, Terraform</td>
+    <td>AWS (S3, Lambda, SES, IAM), Azure, GitHub Actions, Jenkins, Terraform</td>
   </tr>
   <tr>
     <td><b>Familiar with</b></td>
