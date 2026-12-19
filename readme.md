@@ -37,12 +37,12 @@
 
   <tr>
     <td><b>Tooling</b></td>
-    <td>Kubernetes, Helm, Linux, Bash / Shell, pytest, Codex, OpenCode</td>
+    <td>Kubernetes, Helm, Linux, Bash / Shell, pytest, Codex, OpenCode, Github Copilot</td>
   </tr>
 
   <tr>
     <td><b>Cloud & CI/CD</b></td>
-    <td>AWS (S3, Lambda, SES, IAM), Azure, GitHub Actions, Jenkins, Terraform</td>
+    <td>AWS (S3, Lambda, SES, IAM), Azure, ADO, GitHub Actions, Jenkins, Terraform</td>
   </tr>
   <tr>
     <td><b>Familiar with</b></td>
